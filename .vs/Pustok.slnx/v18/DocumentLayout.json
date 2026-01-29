@@ -1,12 +1,449 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.dataaccess\\migrations\\20260129165112_updatedproductsandcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|solutionrelative:pustok.dataaccess\\migrations\\20260129165112_updatedproductsandcategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.presentation\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|solutionrelative:pustok.presentation\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|solutionrelative:pustok.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.presentation\\middlewares\\globalexceptionhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|solutionrelative:pustok.presentation\\middlewares\\globalexceptionhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.presentation\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|solutionrelative:pustok.presentation\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.presentation\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6039865-4CD0-F1D9-BA72-6B0BB79845CF}|Pustok.Presentation\\Pustok.Presentation.csproj|solutionrelative:pustok.presentation\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.dataaccess\\serviceregistrations\\dataaccessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|solutionrelative:pustok.dataaccess\\serviceregistrations\\dataaccessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.dataaccess\\repositories\\implementations\\generic\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|solutionrelative:pustok.dataaccess\\repositories\\implementations\\generic\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.dataaccess\\repositories\\abstractions\\generic\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|solutionrelative:pustok.dataaccess\\repositories\\abstractions\\generic\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.dataaccess\\interceptors\\baseauditableinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|solutionrelative:pustok.dataaccess\\interceptors\\baseauditableinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.dataaccess\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26440287-1239-3FB0-42B4-23D2DDFC51A6}|Pustok.DataAccess\\Pustok.DataAccess.csproj|solutionrelative:pustok.dataaccess\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BB320FD-70DA-67E7-4505-2BD57055517F}|Pustok.Core\\Pustok.Core.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.core\\entites\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BB320FD-70DA-67E7-4505-2BD57055517F}|Pustok.Core\\Pustok.Core.csproj|solutionrelative:pustok.core\\entites\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BB320FD-70DA-67E7-4505-2BD57055517F}|Pustok.Core\\Pustok.Core.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.core\\entites\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BB320FD-70DA-67E7-4505-2BD57055517F}|Pustok.Core\\Pustok.Core.csproj|solutionrelative:pustok.core\\entites\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BB320FD-70DA-67E7-4505-2BD57055517F}|Pustok.Core\\Pustok.Core.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.core\\entites\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BB320FD-70DA-67E7-4505-2BD57055517F}|Pustok.Core\\Pustok.Core.csproj|solutionrelative:pustok.core\\entites\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BB320FD-70DA-67E7-4505-2BD57055517F}|Pustok.Core\\Pustok.Core.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.core\\entites\\common\\baseauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BB320FD-70DA-67E7-4505-2BD57055517F}|Pustok.Core\\Pustok.Core.csproj|solutionrelative:pustok.core\\entites\\common\\baseauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\services\\implementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\services\\implementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\services\\implementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\services\\implementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\services\\abstractions\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\services\\abstractions\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\services\\abstractions\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\services\\abstractions\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\exceptions\\alreadyexistexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\exceptions\\alreadyexistexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\abstractions\\ibaseexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\abstractions\\ibaseexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\dtos\\categorydtos\\categorygetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\dtos\\categorydtos\\categorygetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\dtos\\productdtos\\productgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\dtos\\productdtos\\productgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|c:\\users\\lgurbanova\\source\\repos\\pustokmpa201\\pustok.business\\dtos\\resultdtos\\resultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD4B633-BDF4-A96E-497C-B0C001C3691B}|Pustok.Business\\Pustok.Business.csproj|solutionrelative:pustok.business\\dtos\\resultdtos\\resultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Pustok.Presentation\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\appsettings.Development.json",
+              "RelativeToolTip": "Pustok.Presentation\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T16:51:55.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260129165112_UpdatedProductsAndCategories.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Migrations\\20260129165112_UpdatedProductsAndCategories.cs",
+              "RelativeDocumentMoniker": "Pustok.DataAccess\\Migrations\\20260129165112_UpdatedProductsAndCategories.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Migrations\\20260129165112_UpdatedProductsAndCategories.cs",
+              "RelativeToolTip": "Pustok.DataAccess\\Migrations\\20260129165112_UpdatedProductsAndCategories.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAAAKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:51:12.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Pustok.Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\Program.cs",
+              "RelativeToolTip": "Pustok.Presentation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:48:18.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GlobalExceptionHandlers.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\Middlewares\\GlobalExceptionHandlers.cs",
+              "RelativeDocumentMoniker": "Pustok.Presentation\\Middlewares\\GlobalExceptionHandlers.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\Middlewares\\GlobalExceptionHandlers.cs",
+              "RelativeToolTip": "Pustok.Presentation\\Middlewares\\GlobalExceptionHandlers.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:47:49.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Pustok.Presentation\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Pustok.Presentation\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAzwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:46:55.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Pustok.Presentation\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Presentation\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Pustok.Presentation\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAzwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:46:45.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataAccessServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\ServiceRegistrations\\DataAccessServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Pustok.DataAccess\\ServiceRegistrations\\DataAccessServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\ServiceRegistrations\\DataAccessServiceRegistration.cs",
+              "RelativeToolTip": "Pustok.DataAccess\\ServiceRegistrations\\DataAccessServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:46:02.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Repositories\\Implementations\\Generic\\Repository.cs",
+              "RelativeDocumentMoniker": "Pustok.DataAccess\\Repositories\\Implementations\\Generic\\Repository.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Repositories\\Implementations\\Generic\\Repository.cs",
+              "RelativeToolTip": "Pustok.DataAccess\\Repositories\\Implementations\\Generic\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:45:22.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Repositories\\Abstractions\\Generic\\IRepository.cs",
+              "RelativeDocumentMoniker": "Pustok.DataAccess\\Repositories\\Abstractions\\Generic\\IRepository.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Repositories\\Abstractions\\Generic\\IRepository.cs",
+              "RelativeToolTip": "Pustok.DataAccess\\Repositories\\Abstractions\\Generic\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:44:47.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseAuditableInterceptor.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Interceptors\\BaseAuditableInterceptor.cs",
+              "RelativeDocumentMoniker": "Pustok.DataAccess\\Interceptors\\BaseAuditableInterceptor.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Interceptors\\BaseAuditableInterceptor.cs",
+              "RelativeToolTip": "Pustok.DataAccess\\Interceptors\\BaseAuditableInterceptor.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:44:07.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Pustok.DataAccess\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.DataAccess\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "Pustok.DataAccess\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:43:04.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Core\\Entites\\Product.cs",
+              "RelativeDocumentMoniker": "Pustok.Core\\Entites\\Product.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Core\\Entites\\Product.cs",
+              "RelativeToolTip": "Pustok.Core\\Entites\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:42:07.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Core\\Entites\\Category.cs",
+              "RelativeDocumentMoniker": "Pustok.Core\\Entites\\Category.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Core\\Entites\\Category.cs",
+              "RelativeToolTip": "Pustok.Core\\Entites\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:41:58.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Core\\Entites\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Pustok.Core\\Entites\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Core\\Entites\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Pustok.Core\\Entites\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:41:56.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseAuditableEntity.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Core\\Entites\\Common\\BaseAuditableEntity.cs",
+              "RelativeDocumentMoniker": "Pustok.Core\\Entites\\Common\\BaseAuditableEntity.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Core\\Entites\\Common\\BaseAuditableEntity.cs",
+              "RelativeToolTip": "Pustok.Core\\Entites\\Common\\BaseAuditableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:41:42.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Services\\Implementations\\ProductService.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Services\\Implementations\\ProductService.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Services\\Implementations\\ProductService.cs",
+              "RelativeToolTip": "Pustok.Business\\Services\\Implementations\\ProductService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAQwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:39:45.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Services\\Implementations\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Services\\Implementations\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Services\\Implementations\\CategoryService.cs",
+              "RelativeToolTip": "Pustok.Business\\Services\\Implementations\\CategoryService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAQwFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:39:23.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Services\\Abstractions\\IProductService.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Services\\Abstractions\\IProductService.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Services\\Abstractions\\IProductService.cs",
+              "RelativeToolTip": "Pustok.Business\\Services\\Abstractions\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:38:25.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Services\\Abstractions\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Services\\Abstractions\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Services\\Abstractions\\ICategoryService.cs",
+              "RelativeToolTip": "Pustok.Business\\Services\\Abstractions\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:37:49.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Pustok.Business\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:37:12.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AlreadyExistException.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Exceptions\\AlreadyExistException.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Exceptions\\AlreadyExistException.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Exceptions\\AlreadyExistException.cs",
+              "RelativeToolTip": "Pustok.Business\\Exceptions\\AlreadyExistException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:36:45.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IBaseException.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Abstractions\\IBaseException.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Abstractions\\IBaseException.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Abstractions\\IBaseException.cs",
+              "RelativeToolTip": "Pustok.Business\\Abstractions\\IBaseException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:36:07.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CategoryGetDto.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Dtos\\CategoryDtos\\CategoryGetDto.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Dtos\\CategoryDtos\\CategoryGetDto.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Dtos\\CategoryDtos\\CategoryGetDto.cs",
+              "RelativeToolTip": "Pustok.Business\\Dtos\\CategoryDtos\\CategoryGetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:34:58.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductGetDto.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Dtos\\ProductDtos\\ProductGetDto.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Dtos\\ProductDtos\\ProductGetDto.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Dtos\\ProductDtos\\ProductGetDto.cs",
+              "RelativeToolTip": "Pustok.Business\\Dtos\\ProductDtos\\ProductGetDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA5wBAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:34:12.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Dtos\\ResultDtos\\ResultDto.cs",
+              "RelativeDocumentMoniker": "Pustok.Business\\Dtos\\ResultDtos\\ResultDto.cs",
+              "ToolTip": "C:\\Users\\lgurbanova\\source\\repos\\PustokMpa201\\Pustok.Business\\Dtos\\ResultDtos\\ResultDto.cs",
+              "RelativeToolTip": "Pustok.Business\\Dtos\\ResultDtos\\ResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:31:31.8Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

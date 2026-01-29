@@ -29,3 +29,5 @@ C:\Users\lgurbanova\source\repos\PustokMpa201\Pustok.DataAccess\obj\Debug\net10.
 C:\Users\lgurbanova\source\repos\PustokMpa201\Pustok.DataAccess\obj\Debug\net10.0\refint\Pustok.DataAccess.dll
 C:\Users\lgurbanova\source\repos\PustokMpa201\Pustok.DataAccess\obj\Debug\net10.0\Pustok.DataAccess.pdb
 C:\Users\lgurbanova\source\repos\PustokMpa201\Pustok.DataAccess\obj\Debug\net10.0\ref\Pustok.DataAccess.dll
+C:\Users\lgurbanova\source\repos\PustokMpa201\Pustok.DataAccess\bin\Debug\net10.0\Pustok.DataAccess.runtimeconfig.json
+C:\Users\lgurbanova\source\repos\PustokMpa201\Pustok.DataAccess\obj\Debug\net10.0\Pustok.DataAccess.genruntimeconfig.cache

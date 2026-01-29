@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Pustok.DataAccess")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af2243ed9999b19e9dd3785f7671b0644155d22b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a84f12c35d25077efeea8a3bef92920be690b06")]
 [assembly: System.Reflection.AssemblyProductAttribute("Pustok.DataAccess")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Pustok.DataAccess")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
